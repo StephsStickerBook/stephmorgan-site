@@ -6,6 +6,14 @@
     <image:image><image:loc>https://stephmorgan.us/images/headshot.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://stephmorgan.us/customer-case-studies/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://stephmorgan.us/images/hub-page.jpg</image:loc></image:image>
+    <image:image><image:loc>https://stephmorgan.us/images/hub-intermountain.jpg</image:loc></image:image>
+    <image:image><image:loc>https://stephmorgan.us/images/hub-lansing.jpg</image:loc></image:image>
+    <image:image><image:loc>https://stephmorgan.us/images/hub-roche.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://stephmorgan.us/vip-welcome-kit/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image><image:loc>https://stephmorgan.us/images/pcs-letter.jpg</image:loc></image:image>
