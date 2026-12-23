@@ -13,6 +13,7 @@
 
 ## Case studies
 
+- [Interactive Product Demo Program for HealthEquity](https://stephmorgan.us/interactive-demos/): a guided and click-through demo program built from scratch. Views grew 1,252% in 7 months, and sales leaders call it the #1 tool sellers need.
 - [Summit by HealthEquity Event Content](https://stephmorgan.us/summit-by-healthequity/): every word of HealthEquity’s first hosted conference, from the microsite and 16 emails to ads, signage, and table stands. It sold out.
 - [Customer Case Study Program for HealthEquity](https://stephmorgan.us/customer-case-studies/): HealthEquity went from 2 older case studies to a 12-story program and hub, organized by goal, business type, and industry, with sales slides and blogs.
 - [VIP Welcome Kit Direct Mail for TD Ameritrade](https://stephmorgan.us/vip-welcome-kit/): a direct mail welcome kit that made TD Ameritrade’s highest-volume traders feel like VIPs. Gold, Direct Mail, 2018 FCS Portfolio Awards.
